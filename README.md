@@ -1,3 +1,4 @@
+![Nail Crush — The Digital Beauty Issue](./nail-crush-cover.jpg)
 # nail crush.
 
 ### Saving is not choosing.
