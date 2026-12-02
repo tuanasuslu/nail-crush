@@ -8,7 +8,7 @@ Nail Crush turns the familiar mechanics of dating apps into a playful way to cho
 
 **[TRY THE LIVE EXPERIENCE ↗](https://tuanasuslu.github.io/nail-crush/)**
 
-**[VIEW THE FULL CASE STUDY ↗](./Nail_Crush_Case_Study_Uppercase_Final.pdf)**
+**[VIEW THE FULL CASE STUDY ↗](https://tuanasuslu.github.io/nail-crush/Nail_Crush_Case_Study_Uppercase_Final.pdf)**
 
 ## The idea
 
